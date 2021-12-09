@@ -115,3 +115,4 @@ https://code.visualstudio.com/docs/setup/mac
 ## 5. Configuration
 1. Postgresql master password: Run pgAdmin4 and change it to postgres
 2. **Build TASVideos:** CMD+SHIFT+D > Select TASVideos, click on green arrow to run
+3. If you use **Safari**, you will need to visit https://localhost:5001 and input your username and password to the appearing prompt in order to http://localhost:5000 correctly 
