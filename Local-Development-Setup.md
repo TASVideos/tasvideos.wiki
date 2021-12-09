@@ -1,0 +1,109 @@
+# Prerequisites
+* **Git**
+* **.NET Core 5.0 SDK**
+*  **Visual Studio** recommended for best development experience or **VSCode**
+*  **postgres** for the local database or **MSSQL from Visual Studio**
+
+# Windows 10
+## 1. Install Git
+https://git-scm.com/download/win
+
+## 2. Install .NET 5.0
+https://dotnet.microsoft.com/download/dotnet/5.0
+
+## 3. Install Postgresql
+https://www.postgresql.org/download/windows/
+
+## 4. Install Visual Studio or VSCode
+### Visual Studio
+1. Install **Visual Studio Community 2019** from https://visualstudio.microsoft.com/
+2. Run Visual Studio installer and select the following:
+* **ASP.NET and web development**
+* **.NET desktop development**
+3. **Clone repository** from https://github.com/TASVideos/tasvideos.git
+4. **Open TASVideos.sln**
+5. Select the following project to be built:
+* **Postgres**
+* Use the **Dev Postgres** profiles. This will better mimic deployed environments
+* **MSSQL**
+* Select profile **Dev MsSql (Sample Data)**
+* Note that once you run once with Sample Data, the profile **Dev MySql (No Recreate)** can be used for quicker start up times
+
+### VSCode
+https://code.visualstudio.com/Download
+1. **Install C# extension**: CTRL+SHIFT+X > C#
+2. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
+
+## 5. Configuration
+1. **Postgresql master password:** Run **pgAdmin4** and change it to **postgres**
+2. **Build TASVideos:** CTRL+SHIFT+D > Select TASVideos, click on green arrow to run
+
+# Ubuntu 20.04.3
+## 1. Install Git
+https://git-scm.com/download/linux
+
+> sudo apt install git
+
+## 2. Install .NET 5.0
+https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu
+
+`wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb`
+
+`sudo dpkg -i packages-microsoft-prod.deb`
+
+`rm packages-microsoft-prod.deb`
+
+`sudo apt-get install -y apt-transport-https`
+
+`sudo apt-get install -y dotnet-sdk-5.0`
+
+## 3. Install Postgresql
+https://www.postgresql.org/download/linux/ubuntu/
+
+`sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'`
+
+`wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -`
+
+`sudo apt-get update`
+
+`sudo apt-get -y install postgresql`
+
+## 4. Install VSCode
+You can download it with Ubuntu Software.
+1. **Install C# extension**: CTRL+SHIFT+X > C#
+2. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
+
+## 5. Configuration
+1. **Postgresql master password:** 
+> sudo -u postgres psql postgres
+
+> \password postgres
+2. **Build TASVideos:** CTRL+SHIFT+D > Select TASVideos, click on green arrow to run
+
+# macOS Big Sur 11.0
+## 1. Install Git
+https://git-scm.com/download/mac
+
+## 2. Install .NET 5.0
+https://dotnet.microsoft.com/download/dotnet/5.0
+
+## 3. Install Postgresql
+https://www.postgresql.org/download/macosx/
+
+## 4. Install Visual Studio or VSCode
+### Visual Studio
+1. Install **Visual Studio Community 2019** from https://visualstudio.microsoft.com/
+2. Run Visual Studio installer
+3. **Clone repository** from https://github.com/TASVideos/tasvideos.git
+4. **Open TASVideos.sln**
+5. Select the following project to be built:
+TASVideos Demo
+
+### VSCode
+https://code.visualstudio.com/docs/setup/mac
+1. **Install C# extension:** CMD+SHIFT+X > C#
+2. **Clone Repository:** CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
+
+## 5. Configuration
+1. Postgresql master password: Run pgAdmin4 and change it to postgres
+2. **Build TASVideos:** CMD+SHIFT+D > Select TASVideos, click on green arrow to run
