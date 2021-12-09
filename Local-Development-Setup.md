@@ -42,32 +42,37 @@ https://code.visualstudio.com/Download
 ## 1. Install Git
 https://git-scm.com/download/linux
 
-> sudo apt install git
+```bash
+sudo apt install git
+```
 
 ## 2. Install .NET 5.0
 https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu
 
-`wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb`
+```bash
+wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb \
 
-`sudo dpkg -i packages-microsoft-prod.deb`
+sudo dpkg -i packages-microsoft-prod.deb \
 
-`rm packages-microsoft-prod.deb`
+rm packages-microsoft-prod.deb \
 
-`sudo apt-get install -y apt-transport-https`
+sudo apt-get install -y apt-transport-https \
 
-`sudo apt-get install -y dotnet-sdk-5.0`
+sudo apt-get install -y dotnet-sdk-5.0
+```
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/linux/ubuntu/
 
-`sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'`
+```bash
+sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list' \
 
-`wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -`
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add - \
 
-`sudo apt-get update`
+sudo apt-get update \
 
-`sudo apt-get -y install postgresql`
-
+sudo apt-get -y install postgresql
+```
 ## 4. Install VSCode
 You can download it with Ubuntu Software.
 1. **Install C# extension**: CTRL+SHIFT+X > C#
@@ -75,9 +80,12 @@ You can download it with Ubuntu Software.
 
 ## 5. Configuration
 1. **Postgresql master password:** 
-> sudo -u postgres psql postgres
-
-> \password postgres
+```bash
+sudo -u postgres psql postgres
+```
+```
+\password postgres
+```
 2. **Build TASVideos:** CTRL+SHIFT+D > Select TASVideos, click on green arrow to run
 
 # macOS Big Sur 11.0
