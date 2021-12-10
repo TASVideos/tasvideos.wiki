@@ -37,6 +37,9 @@ https://code.visualstudio.com/Download
 ## 5. Configuration
 1. **Postgresql master password:** Run **pgAdmin4** and change it to **postgres**
 2. **Build TASVideos:** CTRL+SHIFT+D > Select TASVideos, click on green arrow to run
+3. If you use **Chrome** and **Demo** build, you will need to use https://localhost:5001. 
+
+http://localhost:5000 won't work because of Chrome's default security settings.
 
 # Ubuntu 20.04.3
 ## 1. Install Git
@@ -115,4 +118,4 @@ https://code.visualstudio.com/docs/setup/mac
 ## 5. Configuration
 1. Postgresql master password: Run pgAdmin4 and change it to postgres
 2. **Build TASVideos:** CMD+SHIFT+D > Select TASVideos, click on green arrow to run
-3. If you use **Safari**, you will need to visit https://localhost:5001 and input your username and password to the appearing prompt in order to http://localhost:5000 correctly 
+3. If you use **Safari** and **Demo** build, you will need to visit https://localhost:5001 and input your username and password to the appearing prompt in order to http://localhost:5000 correctly 
