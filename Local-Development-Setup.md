@@ -13,6 +13,7 @@ https://dotnet.microsoft.com/download/dotnet/5.0
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/windows/
+Use the default user postgres with a password postgres, and the default port of 5342 (if you wish to override any of these settings, override the connection string using user secrets)
 
 ## 4. Install Visual Studio or VSCode
 ### Visual Studio
@@ -25,9 +26,6 @@ https://www.postgresql.org/download/windows/
 5. Select the following project to be built:
 * **Postgres**
 * Use the **Dev Postgres** profiles. This will better mimic deployed environments
-* **MSSQL**
-* Select profile **Dev MsSql (Sample Data)**
-* Note that once you run once with Sample Data, the profile **Dev MsSql (No Recreate)** can be used for quicker start up times
 
 ### VSCode
 https://code.visualstudio.com/Download
