@@ -34,6 +34,8 @@ Semgrep
 ### License Compliance
 Debricked
 
+FOSSA
+
 ### Tool Lists Used
 https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools
 
