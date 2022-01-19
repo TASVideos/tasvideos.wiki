@@ -43,6 +43,10 @@ https://github.com/cjbarber/ToolsOfTheTrade#remote-workers
 
 Version https://github.com/cjbarber/ToolsOfTheTrade/commit/62999f2d00a9ea807954b94abe96e02644b23e0f
 
+https://free-for.dev/
+
+https://github.com/ripienaar/free-for-dev/commit/99a73cde53600311b7e7edc0a1dc38a7d4c261af
+
 # Frontend
 ## Accessibility
 [ANDI](https://www.ssa.gov/accessibility/andi/help/install.html)
