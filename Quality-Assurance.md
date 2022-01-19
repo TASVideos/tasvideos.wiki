@@ -45,7 +45,7 @@ Version https://github.com/cjbarber/ToolsOfTheTrade/commit/62999f2d00a9ea807954b
 
 https://free-for.dev/
 
-https://github.com/ripienaar/free-for-dev/commit/99a73cde53600311b7e7edc0a1dc38a7d4c261af
+Version https://github.com/ripienaar/free-for-dev/commit/99a73cde53600311b7e7edc0a1dc38a7d4c261af
 
 # Frontend
 ## Accessibility
