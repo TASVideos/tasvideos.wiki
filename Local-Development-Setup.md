@@ -13,7 +13,7 @@ https://dotnet.microsoft.com/download/dotnet/5.0
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/windows/
-Use the default user postgres with a password postgres, and the default port of 5342 (if you wish to override any of these settings, override the connection string using user secrets)
+Use the default user postgres with a password postgres, and the default port of 5432 (if you wish to override any of these settings, override the connection string using user secrets)
 
 ## 4. Install Visual Studio or VSCode
 ### Visual Studio
