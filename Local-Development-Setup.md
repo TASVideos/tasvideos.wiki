@@ -1,6 +1,6 @@
 # Prerequisites
 * **Git**
-* **.NET Core 5.0 SDK**
+* **.NET Core 6.0 SDK**
 *  **Visual Studio** recommended for best development experience or **VSCode**
 *  **postgres** for the local database or **MSSQL from Visual Studio**
 
@@ -8,8 +8,8 @@
 ## 1. Install Git
 https://git-scm.com/download/win
 
-## 2. Install .NET 5.0
-https://dotnet.microsoft.com/download/dotnet/5.0
+## 2. Install .NET 6.0
+https://dotnet.microsoft.com/download/dotnet/6.0
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/windows/
@@ -47,7 +47,7 @@ https://git-scm.com/download/linux
 sudo apt install git
 ```
 
-## 2. Install .NET 5.0
+## 2. Install .NET 6.0
 https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu
 
 ```bash
@@ -59,7 +59,7 @@ rm packages-microsoft-prod.deb \
 
 sudo apt-get install -y apt-transport-https \
 
-sudo apt-get install -y dotnet-sdk-5.0
+sudo apt-get install -y dotnet-sdk-6.0
 ```
 
 ## 3. Install Postgresql
@@ -93,8 +93,8 @@ sudo -u postgres psql postgres
 ## 1. Install Git
 https://git-scm.com/download/mac
 
-## 2. Install .NET 5.0
-https://dotnet.microsoft.com/download/dotnet/5.0
+## 2. Install .NET 6.0
+https://dotnet.microsoft.com/download/dotnet/6.0
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/macosx/
