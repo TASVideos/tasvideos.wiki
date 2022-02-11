@@ -17,7 +17,7 @@ Use the default user postgres with a password postgres, and the default port of 
 
 ## 4. Install Visual Studio or VSCode
 ### Visual Studio
-1. Install **Visual Studio Community 2019** from https://visualstudio.microsoft.com/
+1. Install **Visual Studio Community 2022** from https://visualstudio.microsoft.com/
 2. Run Visual Studio installer and select the following:
 * **ASP.NET and web development**
 * **.NET desktop development**
@@ -101,7 +101,7 @@ https://www.postgresql.org/download/macosx/
 
 ## 4. Install Visual Studio or VSCode
 ### Visual Studio
-1. Install **Visual Studio Community 2019** from https://visualstudio.microsoft.com/
+1. Install **Visual Studio Community 2022** from https://visualstudio.microsoft.com/
 2. Run Visual Studio installer
 3. **Clone repository** from https://github.com/TASVideos/tasvideos.git
 4. **Open TASVideos.sln**
