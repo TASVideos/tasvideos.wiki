@@ -24,8 +24,8 @@ Use the default user postgres with a password postgres, and the default port of 
 3. **Clone repository** from https://github.com/TASVideos/tasvideos.git
 4. **Open TASVideos.sln**
 5. Select the following project to be built:
-* **Postgres**
-* Use the **Dev Postgres** profiles. This will better mimic deployed environments
+* **Dev (Generate Sample Data)**
+* Next time **Dev (Sample Data No Recreate)** can be used for quicker start up times.
 
 ### VS Code
 1. Install **VS Code** from https://code.visualstudio.com/Download
@@ -39,7 +39,7 @@ Use the default user postgres with a password postgres, and the default port of 
 
 http://localhost:5000 won't work because of Chrome's default security settings.
 
-# Ubuntu 20.04.3
+# Ubuntu 20.04.4 LTS
 ## 1. Install Git
 https://git-scm.com/download/linux
 
@@ -72,14 +72,7 @@ sudo apt-get -y install postgresql
 3. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
 
 ## 5. Configuration
-1. **Postgresql master password:** 
-```bash
-sudo -u postgres psql postgres
-```
-```
-\password postgres
-```
-2. **Build TASVideos:** CTRL+SHIFT+D > Select TASVideos, click on green arrow to run
+1. **Build TASVideos:** CTRL+SHIFT+D > Select TASVideos, click on green arrow to run
 
 # macOS Big Sur 11.0
 ## 1. Install Git
