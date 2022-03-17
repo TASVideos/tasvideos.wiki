@@ -1,7 +1,7 @@
 # Prerequisites
 * **Git**
 * **.NET Core 6.0 SDK**
-*  **Visual Studio** recommended for best development experience or **VSCode**
+*  **Visual Studio 2022** recommended for best development experience or **VSCode**
 *  **postgres** for the local database
 
 # Windows 10
@@ -34,7 +34,7 @@ https://code.visualstudio.com/Download
 
 ## 5. Configuration
 1. **Postgresql master password:** Run **pgAdmin4** and change it to **postgres**
-2. **Build TASVideos:** CTRL+SHIFT+D > Select TASVideos, click on green arrow to run
+2. **Build TASVideos:** CTRL+SHIFT+D > Select **TASVideos**, click on green arrow to run
 3. If you use **Chrome** and **Demo** build, you will need to use https://localhost:5001
 
 http://localhost:5000 won't work because of Chrome's default security settings.
@@ -62,11 +62,8 @@ https://www.postgresql.org/download/linux/ubuntu/
 
 ```bash
 sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
-
 wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
-
 sudo apt-get update
-
 sudo apt-get -y install postgresql
 ```
 ## 4. Install VSCode
