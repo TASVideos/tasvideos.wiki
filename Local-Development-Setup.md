@@ -51,26 +51,21 @@ sudo apt install git
 https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu
 
 ```bash
-wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb \
-
-sudo dpkg -i packages-microsoft-prod.deb \
-
-rm packages-microsoft-prod.deb \
-
-sudo apt-get install -y apt-transport-https \
-
-sudo apt-get install -y dotnet-sdk-6.0
+wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+sudo dpkg -i packages-microsoft-prod.deb
+rm packages-microsoft-prod.deb
+sudo apt-get update; sudo apt-get install -y apt-transport-https && sudo apt-get update && sudo apt-get install -y dotnet-sdk-6.0
 ```
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/linux/ubuntu/
 
 ```bash
-sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list' \
+sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
 
-wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add - \
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
 
-sudo apt-get update \
+sudo apt-get update
 
 sudo apt-get -y install postgresql
 ```
