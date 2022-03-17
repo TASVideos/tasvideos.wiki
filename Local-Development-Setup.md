@@ -2,7 +2,7 @@
 * **Git**
 * **.NET Core 6.0 SDK**
 *  **Visual Studio** recommended for best development experience or **VSCode**
-*  **postgres** for the local database or **MSSQL from Visual Studio**
+*  **postgres** for the local database
 
 # Windows 10
 ## 1. Install Git
