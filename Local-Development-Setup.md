@@ -1,7 +1,7 @@
 # Prerequisites
 * **Git**
 * **.NET Core 6.0 SDK**
-*  **Visual Studio 2022** recommended for best development experience or **VSCode**
+*  **Visual Studio 2022** recommended for best development experience or **VS Code**
 *  **postgres** for the local database
 
 # Windows 10
@@ -15,7 +15,7 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 https://www.postgresql.org/download/windows/
 Use the default user postgres with a password postgres, and the default port of 5432 (if you wish to override any of these settings, override the connection string using user secrets)
 
-## 4. Install Visual Studio or VSCode
+## 4. Install Visual Studio or VS Code
 ### Visual Studio
 1. Install **Visual Studio Community 2022** from https://visualstudio.microsoft.com/
 2. Run Visual Studio installer and select the following:
@@ -27,10 +27,10 @@ Use the default user postgres with a password postgres, and the default port of 
 * **Postgres**
 * Use the **Dev Postgres** profiles. This will better mimic deployed environments
 
-### VSCode
-https://code.visualstudio.com/Download
-1. **Install C# extension**: CTRL+SHIFT+X > C#
-2. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
+### VS Code
+1. Install **VS Code** from https://code.visualstudio.com/Download
+2. **Install C# extension**: CTRL+SHIFT+X > C#
+3. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
 
 ## 5. Configuration
 1. **Postgresql master password:** Run **pgAdmin4** and change it to **postgres**
@@ -66,10 +66,10 @@ wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-
 sudo apt-get update
 sudo apt-get -y install postgresql
 ```
-## 4. Install VSCode
-You can download it with Ubuntu Software.
-1. **Install C# extension**: CTRL+SHIFT+X > C#
-2. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
+## 4. Install VS Code
+1. Install **VS Code** from https://code.visualstudio.com/Download
+2. Install **C# extension**: CTRL+SHIFT+X > C#
+3. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
 
 ## 5. Configuration
 1. **Postgresql master password:** 
@@ -91,7 +91,7 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 ## 3. Install Postgresql
 https://www.postgresql.org/download/macosx/
 
-## 4. Install Visual Studio or VSCode
+## 4. Install Visual Studio or VS Code
 ### Visual Studio
 1. Install **Visual Studio Community 2022** from https://visualstudio.microsoft.com/
 2. Run Visual Studio installer
@@ -100,7 +100,7 @@ https://www.postgresql.org/download/macosx/
 5. Select the following project to be built:
 TASVideos Demo
 
-### VSCode
+### VS Code
 https://code.visualstudio.com/docs/setup/mac
 1. **Install C# extension:** CMD+SHIFT+X > C#
 2. **Clone Repository:** CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
