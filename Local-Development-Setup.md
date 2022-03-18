@@ -1,6 +1,6 @@
 # Prerequisites
 * **Git**
-* **.NET Core 6.0 SDK**
+* **.NET 6.0 SDK**
 *  **Visual Studio 2022** recommended for best development experience or **VS Code**
 *  **postgres** for the local database
 
@@ -8,12 +8,14 @@
 ## 1. Install Git
 https://git-scm.com/download/win
 
-## 2. Install .NET 6.0
-https://dotnet.microsoft.com/download/dotnet/6.0
+## 2. Install .NET 6.0 SDK
+https://dotnet.microsoft.com/en-us/download/dotnet/6.0
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/windows/
-Use the default user postgres with a password postgres, and the default port of 5432 (if you wish to override any of these settings, override the connection string using user secrets)
+- Use the default user postgres with a password postgres, and the default port of 5432 (if you wish to override any of these settings, override the connection string using user secrets)
+- **Postgresql master password:** Run **pgAdmin4** and change it to **postgres**
+
 
 ## 4. Install Visual Studio or VS Code
 ### Visual Studio
@@ -31,13 +33,9 @@ Use the default user postgres with a password postgres, and the default port of 
 1. Install **VS Code** from https://code.visualstudio.com/Download
 2. **Install C# extension**: CTRL+SHIFT+X > C#
 3. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
+4. **Build TASVideos:** CTRL+SHIFT+D > Select **TASVideos**, click on green arrow to run
 
-## 5. Configuration
-1. **Postgresql master password:** Run **pgAdmin4** and change it to **postgres**
-2. **Build TASVideos:** CTRL+SHIFT+D > Select **TASVideos**, click on green arrow to run
-3. If you use **Chrome** and **Demo** build, you will need to use https://localhost:5001
-
-http://localhost:5000 won't work because of Chrome's default security settings.
+Note: If you use **Chrome** and **Demo** build, you will need to use https://localhost:5001
 
 # Ubuntu 20.04.4 LTS
 ## 1. Install Git
@@ -47,8 +45,8 @@ https://git-scm.com/download/linux
 sudo apt install git
 ```
 
-## 2. Install .NET 6.0
-https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu
+## 2. Install .NET 6.0 SDK
+https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu#2004-
 
 ```bash
 wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
@@ -70,19 +68,18 @@ sudo apt-get -y install postgresql
 1. Install **VS Code** from https://code.visualstudio.com/Download
 2. Install **C# extension**: CTRL+SHIFT+X > C#
 3. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
-
-## 5. Configuration
-1. **Build TASVideos:** CTRL+SHIFT+D > Select TASVideos, click on green arrow to run
+4. **Build TASVideos:** CTRL+SHIFT+D > Select TASVideos, click on green arrow to run
 
 # macOS Big Sur 11.0
 ## 1. Install Git
 https://git-scm.com/download/mac
 
 ## 2. Install .NET 6.0
-https://dotnet.microsoft.com/download/dotnet/6.0
+https://dotnet.microsoft.com/en-us/download/dotnet/6.0
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/macosx/
+1. Postgresql master password: Run pgAdmin4 and change it to postgres
 
 ## 4. Install Visual Studio or VS Code
 ### Visual Studio
@@ -93,12 +90,10 @@ https://www.postgresql.org/download/macosx/
 5. Select the following project to be built:
 TASVideos Demo
 
+If you use **Safari** and **Demo** build, you will need to visit https://localhost:5001 and input your username and password to the appearing prompt in order to http://localhost:5000 correctly work
+
 ### VS Code
 https://code.visualstudio.com/docs/setup/mac
 1. **Install C# extension:** CMD+SHIFT+X > C#
 2. **Clone Repository:** CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
-
-## 5. Configuration
-1. Postgresql master password: Run pgAdmin4 and change it to postgres
 2. **Build TASVideos:** CMD+SHIFT+D > Select TASVideos, click on green arrow to run
-3. If you use **Safari** and **Demo** build, you will need to visit https://localhost:5001 and input your username and password to the appearing prompt in order to http://localhost:5000 correctly work
