@@ -33,7 +33,8 @@ https://www.postgresql.org/download/windows/
 1. Install **VS Code** from https://code.visualstudio.com/Download
 2. **Install C# extension**: CTRL+SHIFT+X > C#
 3. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
-4. **Build TASVideos:** CTRL+SHIFT+D > Select **TASVideos**, click on green arrow to run
+4. **Build TASVideos:** CTRL+SHIFT+D > Select **TASVideos (Generate Sample Data)**, click on green arrow to run
+* Next time **TASVideos (Sample Data No Recreate)** can be used for quicker start up times.
 
 Note: If you use **Chrome** and **Demo** build, you will need to use https://localhost:5001
 
@@ -68,7 +69,8 @@ sudo apt-get -y install postgresql
 1. Install **VS Code** from https://code.visualstudio.com/Download
 2. Install **C# extension**: CTRL+SHIFT+X > C#
 3. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
-4. **Build TASVideos:** CTRL+SHIFT+D > Select TASVideos, click on green arrow to run
+4. **Build TASVideos:** CTRL+SHIFT+D > Select **TASVideos (Generate Sample Data)**, click on green arrow to run
+* Next time **TASVideos (Sample Data No Recreate)** can be used for quicker start up times.
 
 # macOS Big Sur 11.0
 ## 1. Install Git
