@@ -44,4 +44,4 @@ Scripts for handling the server.
 
 # Other
 
-[Swagger API](https://swagger.io/) @ /api or /api/index.html Example: https://demo.tasvideos.org/api/index.html
+[Swagger API](https://swagger.io/) @ /api or /api/index.html Example: https://tasvideos.org/api/index.html
