@@ -59,19 +59,18 @@ Version https://github.com/ripienaar/free-for-dev/commit/99a73cde53600311b7e7edc
 Browserstack
 
 ## Online Validators
-TODO: Remove "demo." from URLs
 ### CSS
-https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fdemo.tasvideos.org%2F&profile=css3svg&usermedium=all&warning=1&vextwarning=&lang=en
+https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Ftasvideos.org%2F&profile=css3svg&usermedium=all&warning=1&vextwarning=&lang=en
 ### HTML
-https://validator.w3.org/nu/?doc=https%3A%2F%2Fdemo.tasvideos.org%2F
+https://validator.w3.org/nu/?doc=https%3A%2F%2Ftasvideos.org%2F
 ### i18n
-https://validator.w3.org/i18n-checker/check?uri=https%3A%2F%2Fdemo.tasvideos.org%2F#validate-by-uri+
+https://validator.w3.org/i18n-checker/check?uri=https%3A%2F%2Ftasvideos.org%2F#validate-by-uri+
 ### RSS
-[News.rss](https://validator.w3.org/feed/check.cgi?url=https%3A%2F%2Fdemo.tasvideos.org%2FNews.rss)
+[News.rss](https://validator.w3.org/feed/check.cgi?url=https%3A%2F%2Ftasvideos.org%2FNews.rss)
 
-[Publication.rss](https://validator.w3.org/feed/check.cgi?url=https%3A%2F%2Fdemo.tasvideos.org%2FPublication.rss)
+[Publication.rss](https://validator.w3.org/feed/check.cgi?url=https%3A%2F%2Ftasvideos.org%2FPublication.rss)
 
-[Submissions.rss](https://validator.w3.org/feed/check.cgi?url=https%3A%2F%2Fdemo.tasvideos.org%2FSubmissions.rss)
+[Submissions.rss](https://validator.w3.org/feed/check.cgi?url=https%3A%2F%2Ftasvideos.org%2FSubmissions.rss)
 
 # For Testers
 ## Virtualized Ubuntu Environments
