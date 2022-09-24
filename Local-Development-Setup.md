@@ -16,6 +16,8 @@ https://www.postgresql.org/download/windows/
 - Use the default user postgres with a password postgres, and the default port of 5432 (if you wish to override any of these settings, override the connection string using user secrets)
 - **Postgresql master password:** Run **pgAdmin4** and change it to **postgres**
 
+## 3.5. Run using commandline IDE
+dotnet run --project TASVideos/TASVideos.csproj --launch-profile Development
 
 ## 4. Install Visual Studio or VS Code
 ### Visual Studio
@@ -99,3 +101,8 @@ https://code.visualstudio.com/docs/setup/mac
 1. **Install C# extension:** CMD+SHIFT+X > C#
 2. **Clone Repository:** CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
 2. **Build TASVideos:** CMD+SHIFT+D > Select TASVideos, click on green arrow to run
+
+### Working with Sample Data
+You want to use the launch profile "Generate Sample Data".  This will load a sanitized sub-set of the production data as a file into a local temp folder and then run that to generate sample data.  This can take some minutes.  After the first successful run of this, you can switch to the profile that does not generate sample data to increase startup time.
+
+All user's passwords are changed to Password1234!@#$ and that should be used when logging into a local instance
