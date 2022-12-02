@@ -13,6 +13,7 @@ https://dotnet.microsoft.com/en-us/download/dotnet/6.0
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/windows/
+- Make sure you don't have an old version already installed
 - Use the default user postgres with a password postgres, and the default port of 5432 (if you wish to override any of these settings, override the connection string using user secrets)
 - **Postgresql master password:** Run **pgAdmin4** and change it to **postgres**
 
