@@ -1,6 +1,6 @@
 # Prerequisites
 * **Git**
-* **.NET 6.0 SDK**
+* **.NET 8.0 SDK**
 *  **Visual Studio 2022** recommended for best development experience or **VS Code**
 *  **postgres** for the local database
 
@@ -8,8 +8,8 @@
 ## 1. Install Git
 https://git-scm.com/download/win
 
-## 2. Install .NET 6.0 SDK
-https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+## 2. Install .NET 8.0 SDK
+https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/windows/
@@ -49,14 +49,14 @@ https://git-scm.com/download/linux
 sudo apt install git
 ```
 
-## 2. Install .NET 6.0 SDK
-https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu#2004-
+## 2. Install .NET 8.0 SDK
+https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu
 
 ```bash
 wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 sudo dpkg -i packages-microsoft-prod.deb
 rm packages-microsoft-prod.deb
-sudo apt-get update; sudo apt-get install -y apt-transport-https && sudo apt-get update && sudo apt-get install -y dotnet-sdk-6.0
+sudo apt-get update; sudo apt-get install -y apt-transport-https && sudo apt-get update && sudo apt-get install -y dotnet-sdk-8.0
 ```
 
 ## 3. Install Postgresql
@@ -79,8 +79,8 @@ sudo apt-get -y install postgresql
 ## 1. Install Git
 https://git-scm.com/download/mac
 
-## 2. Install .NET 6.0
-https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+## 2. Install .NET 8.0
+https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
 ## 3. Install Postgresql
 https://www.postgresql.org/download/macosx/
