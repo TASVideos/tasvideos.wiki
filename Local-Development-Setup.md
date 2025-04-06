@@ -16,7 +16,9 @@
 2. Run Visual Studio installer and select the following:
    * **ASP.NET and web development**
    * **.NET desktop development**
-3. **Clone repository** from https://github.com/TASVideos/tasvideos.git
+3. **Clone repository**
+   * To properly contribute, use your repository fork url created via [Basic Git Contribution Tutorial](https://github.com/TASVideos/tasvideos/wiki/Basic-Git-Contribution-Tutorial), which should look like `https://github.com/{YourUserName}/tasvideos.git`,
+   * or for testing use https://github.com/TASVideos/tasvideos.git
 4. **Open TASVideos.sln**
 5. Select the following project to be built:
    * **Dev (Generate Sample Data)**
@@ -27,7 +29,9 @@ If you don't use Visual Studio, you can use VS Code and manually install the .NE
 1. Install the .NET SDK: https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 2. Install **VS Code** from https://code.visualstudio.com/Download
 3. **Install C# extension**: CTRL(CMD)+SHIFT+X > C#
-4. **Clone Repository**: CTRL+SHIFT+G > Clone Repository > https://github.com/TASVideos/tasvideos.git
+4. **Clone Repository**: CTRL+SHIFT+G > Clone Repository
+   * To properly contribute, use your repository fork url created via [Basic Git Contribution Tutorial](https://github.com/TASVideos/tasvideos/wiki/Basic-Git-Contribution-Tutorial), which should look like `https://github.com/{YourUserName}/tasvideos.git`,
+   * or for testing use https://github.com/TASVideos/tasvideos.git
 5. **Build TASVideos:** CTRL(CMD)+SHIFT+D
    * Select **TASVideos (Generate Sample Data)**, click on green arrow to run
    * Next time **TASVideos (Sample Data No Recreate)** can be used for quicker start up times.
