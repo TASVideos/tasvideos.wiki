@@ -29,6 +29,8 @@ If you're already up to date, you can skip this step.
 ## 3. Do your changes on that new branch
 Now it's time to change files around and thus improve the site!
 
+If you want a local website setup, you now want to check out the [Local Development Setup](https://github.com/TASVideos/tasvideos/wiki/Local-Development-Setup).
+
 ## 4. Pull Request (PR) your changes
 - Make sure you're on your new branch
 - Click "Contribute"
