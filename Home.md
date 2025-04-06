@@ -1,12 +1,12 @@
-Welcome to the tasvideos wiki!
+Welcome to the TASVideos GitHub Wiki!
 
-Use the **Pages** box for more information.
+See the **Pages** card for all pages of this wiki.
 
-# Technologies
+- To quickly contribute raw file changes like images, files, or typos, see the [Basic Git Contribution Tutorial](https://github.com/TASVideos/tasvideos/wiki/Basic-Git-Contribution-Tutorial).
 
-You can view the list of dependencies per project here: https://github.com/TASVideos/tasvideos/network/dependencies
+- To properly contribute with a local debug website with sample data see the [Local Development Setup](https://github.com/TASVideos/tasvideos/wiki/Local-Development-Setup).
 
-# Documents
+### Other informational files
 
 [Readme](https://github.com/TASVideos/tasvideos/blob/master/README.md)
 
