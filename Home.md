@@ -8,14 +8,14 @@ See the **Pages** card for all pages of this wiki.
 
 ### Other informational files
 
-[Readme](https://github.com/TASVideos/tasvideos/blob/master/README.md)
+[Readme](https://github.com/TASVideos/tasvideos/blob/main/README.md)
 
-[Code of Conduct](https://github.com/TASVideos/tasvideos/blob/master/CODE_OF_CONDUCT.md)
+[Code of Conduct](https://github.com/TASVideos/tasvideos/blob/main/CODE_OF_CONDUCT.md)
 
-[Contributing](https://github.com/TASVideos/tasvideos/blob/master/CONTRIBUTING.md)
+[Contributing](https://github.com/TASVideos/tasvideos/blob/main/CONTRIBUTING.md)
 
-[Design Spec](https://github.com/TASVideos/tasvideos/blob/master/DESIGN-SPEC.md)
+[Design Spec](https://github.com/TASVideos/tasvideos/blob/main/DESIGN-SPEC.md)
 
-[License](https://github.com/TASVideos/tasvideos/blob/master/LICENSE)
+[License](https://github.com/TASVideos/tasvideos/blob/main/LICENSE)
 
-[Security](https://github.com/TASVideos/tasvideos/blob/master/SECURITY.md)
+[Security](https://github.com/TASVideos/tasvideos/blob/main/SECURITY.md)
