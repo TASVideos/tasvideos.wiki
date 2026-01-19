@@ -1,8 +1,8 @@
 # Prerequisites
 * Windows 10+, Linux, or macOS
 * **PostgreSQL** for the local database
-* **Visual Studio 2022** (recommended for best development experience)
-   * alternatively **VS Code** with the **.NET 8.0 SDK**
+* **Visual Studio 2026** (recommended for best development experience)
+   * alternatively **VS Code** with the **.NET 10.0 SDK**
 
 # 1. Install Postgresql
 - Windows & macOS: https://www.enterprisedb.com/downloads/postgres-postgresql-downloads
@@ -12,7 +12,7 @@
 - **Postgresql master password:** Run **pgAdmin4** and change it to **postgres**
 
 # 2a. Using Visual Studio
-1. Install **Visual Studio Community 2022** from https://visualstudio.microsoft.com/
+1. Install **Visual Studio Community 2026** from https://visualstudio.microsoft.com/
 2. Run Visual Studio installer and select the following:
    * **ASP.NET and web development**
    * **.NET desktop development**
@@ -26,7 +26,7 @@
 
 # 2b. Using VS Code
 If you don't use Visual Studio, you can use VS Code and manually install the .NET SDK.
-1. Install the .NET SDK: https://dotnet.microsoft.com/en-us/download/dotnet/8.0
+1. Install the .NET SDK: https://dotnet.microsoft.com/en-us/download/dotnet/10.0
 2. Install **VS Code** from https://code.visualstudio.com/Download
 3. **Install C# extension**: CTRL(CMD)+SHIFT+X > C#
 4. **Clone Repository**: CTRL+SHIFT+G > Clone Repository
