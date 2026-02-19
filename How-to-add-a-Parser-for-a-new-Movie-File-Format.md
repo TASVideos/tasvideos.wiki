@@ -12,7 +12,7 @@ However, the following pieces of information are necessary:
 - The movie file must contain the **inputs** required to reproduce the movie.
 - The **duration of the movie** must be extractable from the movie file itself. Ideally this is calculated directly from the included inputs.
   - For systems with a constant frame rate, a frame count is enough.
-  - For systems with variable frame rate, an exact time must be included in the movie file.
+  - For systems with variable frame rate, there must be a way to extract or calculate the total time of the movie. E.g. this could simply be a stored (milli)seconds value, a cycle count, etc.
 
 ## Technical Requirements
 
