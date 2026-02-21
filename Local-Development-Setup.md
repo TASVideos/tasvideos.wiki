@@ -19,7 +19,7 @@
 3. **Clone repository**
    * To properly contribute, use your repository fork url created via [Basic Git Contribution Tutorial](https://github.com/TASVideos/tasvideos/wiki/Basic-Git-Contribution-Tutorial), which should look like `https://github.com/{YourUserName}/tasvideos.git`,
    * or for testing use https://github.com/TASVideos/tasvideos.git
-4. **Open TASVideos.sln**
+4. **Open TASVideos.slnx**
 5. Select the following project to be built:
    * **Dev (Generate Sample Data)**
    * Next time **Dev (Sample Data No Recreate)** can be used for quicker start up times.
